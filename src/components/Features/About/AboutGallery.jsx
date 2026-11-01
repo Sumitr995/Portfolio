@@ -16,7 +16,7 @@ const AboutGallery = () => (
       <Label icon={Images}>Gallery</Label>
       <span className="text-[11px] text-muted-foreground">{gallery.length} shots • Real builds</span>
     </div>
-    <div className="mt-4 grid grid-cols-3 gap-2">
+    <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
       {gallery.map((g) => (
         <div key={g.src} className="group overflow-hidden rounded-xl bg-transparent">
           <img src={g.src} alt={g.label} className="aspect-square w-full object-cover group-hover:scale-[1.02] transition-transform duration-300" loading="lazy" />

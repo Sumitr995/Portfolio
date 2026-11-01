@@ -19,7 +19,7 @@ const AboutFeaturedProjects = () => {
             <img
               src={p.preview || p.previews?.[0] || '/thumbnail/portfolio.png'}
               alt={p.title}
-              className="h-16 w-24 shrink-0 rounded-lg object-cover bg-transparent"
+              className="h-14 w-20 shrink-0 rounded-lg object-cover bg-transparent sm:h-16 sm:w-24"
               loading="lazy"
             />
             <div className="min-w-0 flex-1">

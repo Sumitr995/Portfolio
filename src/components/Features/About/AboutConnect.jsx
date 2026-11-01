@@ -11,7 +11,7 @@ const AboutConnect = ({ profiles }) => (
         <div className="text-sm font-medium text-foreground">Connect & share</div>
         <div className="text-xs text-muted-foreground">QR • Collaborations open • {dataJson?.basics?.location?.city}</div>
       </div>
-      <div className="flex gap-2">
+      <div className="flex flex-wrap gap-2">
         {profiles?.github ? (
           <Button asChild variant="outline" className="rounded-full h-8">
             <a href={profiles.github} target="_blank" rel="noreferrer">
