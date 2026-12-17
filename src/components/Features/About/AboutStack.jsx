@@ -1,9 +1,9 @@
 import HomeStack from '@/components/Features/Home/HomeStack'
-import AboutTechMarquee from '@/components/Features/About/AboutTechMarquee'
+import TechMarquee from '@/components/ui/tech-marquee'
 import { BentoCard, Label } from '@/components/Features/About/AboutBento'
 import dataJson from '@/Data/Data.json'
 
-// Reuses previous AboutTechMarquee (rewritten for minimalist theme) + HomeStack fallback
+// Shared animated marquee for every stack display + HomeStack fallback
 const AboutStack = ({ tech }) => {
   const hasTech = tech?.row1?.length || tech?.row2?.length
   return (
@@ -15,7 +15,7 @@ const AboutStack = ({ tech }) => {
         </span>
       </div>
       <div className="mt-3">
-        {hasTech ? <AboutTechMarquee tech={tech} /> : <HomeStack showEyebrow={false} showTitle={false} className="mt-0" />}
+        {hasTech ? <TechMarquee tech={tech} /> : <HomeStack showEyebrow={false} showTitle={false} className="mt-0" />}
       </div>
     </BentoCard>
   )

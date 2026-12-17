@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button'
 import { BentoCard } from '@/components/Features/About/AboutBento'
 
 const AboutHero = ({ displayName, locationText, email, profiles, roles, paragraph }) => (
-  <BentoCard className="p-6 border">
+  <BentoCard className="p-5 sm:p-6 border">
     <div className="flex flex-wrap items-center gap-2">
       <span className="inline-flex items-center gap-2 rounded-full bg-muted/20 px-3 py-1 text-xs font-medium text-muted-foreground">
         <span className="relative flex h-2 w-2">
@@ -17,13 +17,13 @@ const AboutHero = ({ displayName, locationText, email, profiles, roles, paragrap
         <MapPin className="h-3.5 w-3.5" /> {locationText}
       </span>
       {email ? (
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-muted/20 px-3 py-1 text-xs font-medium text-muted-foreground">
-          <Mail className="h-3.5 w-3.5" /> {email}
+        <span className="inline-flex max-w-full items-center gap-1.5 rounded-full bg-muted/20 px-3 py-1 text-xs font-medium text-muted-foreground">
+          <Mail className="h-3.5 w-3.5 shrink-0" /> <span className="truncate">{email}</span>
         </span>
       ) : null}
     </div>
 
-    <div className="mt-5 flex gap-4">
+    <div className="mt-5 flex flex-col gap-3 min-[400px]:flex-row min-[400px]:gap-4">
       <img
         src="/images/Profile-pic.png"
         alt={displayName}
@@ -31,7 +31,7 @@ const AboutHero = ({ displayName, locationText, email, profiles, roles, paragrap
         loading="eager"
       />
       <div className="min-w-0">
-        <h1 className="text-[1.65rem] font-semibold tracking-tight text-foreground md:text-[1.9rem] leading-none">{displayName}</h1>
+        <h1 className="text-2xl font-semibold tracking-tight text-foreground sm:text-[1.65rem] md:text-[1.9rem] leading-none">{displayName}</h1>
         <div className="mt-1 text-xs font-medium text-muted-foreground">Mumbai • Systems • Realtime</div>
         <div className="mt-2 flex flex-wrap gap-1.5">
           {roles.map((r) => (

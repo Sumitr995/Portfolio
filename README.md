@@ -7,7 +7,7 @@
 I'm **Sumit Rathod**, a Full Stack and Software Developer based in Mumbai, India. I specialize in building scalable, real-time systems and modern web applications with a focus on clean engineering and high-performance user experiences.
 
 - 🎓 **Education:** B.E. in Electronics & Telecommunication Engineering @ Atharva College of Engineering (2023 - 2027)
-- 🌐 **Website:** [sumitr995.me](https://sumitr995.me/)
+- 🌐 **Website:** [Portfolio](https://sumitr995.vercel.app/)
 - 📧 **Email:** [itzsumitr995@gmail.com](mailto:itzsumitr995@gmail.com)
 
 ---

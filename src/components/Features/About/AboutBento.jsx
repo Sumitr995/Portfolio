@@ -28,7 +28,7 @@ export const BentoGrid = ({ children, className, ...props }) => (
 export const BentoCard = ({ children, className, ...props }) => (
   <motion.div
     variants={item}
-    className={cn('group relative flex flex-col overflow-hidden rounded-xl bg-transparent p-5', className)}
+    className={cn('group relative flex flex-col overflow-hidden rounded-xl bg-transparent p-4 sm:p-5', className)}
     {...props}
   >
     {children}

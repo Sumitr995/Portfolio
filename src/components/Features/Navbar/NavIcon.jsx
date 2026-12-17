@@ -59,11 +59,8 @@ const NavIcon = () => {
             </SheetClose>
           </nav>
 
-          {/* Separation line */}
-          <div className="mt-55 border-t border-zinc-200 dark:border-zinc-800" />
-
-          {/* Pixelated canvas at downside - compact, responsive, portfolio content */}
-          <div className="mt-auto pt-4 pb-8">
+          {/* Pixelated canvas centered in the remaining drawer space */}
+          <div className="flex flex-1 items-center justify-center pt-6 pb-8">
             <div ref={canvasWrapRef} className="mx-auto w-full max-w-[260px]">
               <div className="overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
                 <PixelatedCanvas
@@ -88,18 +85,6 @@ const NavIcon = () => {
                   objectFit="cover"
                   className="block w-full h-auto rounded-2xl"
                 />
-              </div>
-              <div className="mt-3 text-center px-1">
-                <p className="text-sm font-semibold leading-none tracking-tight">Sumit Rathod</p>
-                <p className="mt-1 text-xs font-medium leading-none text-zinc-600 dark:text-zinc-400">
-                  Full Stack & Software Developer
-                </p>
-                <p className="mt-1 text-[11px] leading-snug text-muted-foreground">
-                  Building scalable, real-time systems • Mumbai, India
-                </p>
-                {/* <p className="mt-1.5 text-[11px] leading-relaxed text-muted-foreground/80">
-                  
-                </p> */}
               </div>
             </div>
           </div>

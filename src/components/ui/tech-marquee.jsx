@@ -7,9 +7,6 @@ const normalize = (value) => String(value ?? '').trim().toLowerCase()
 
 const MarqueeRow = ({ items, reverse = false, duration = 28 }) => {
   const normalized = normalizeItems(items)
-  if (!normalized.length) return null
-
-  const doubled = [...normalized, ...normalized]
 
   const [cdnIconByTech, setCdnIconByTech] = useState({})
 
@@ -46,11 +43,15 @@ const MarqueeRow = ({ items, reverse = false, duration = 28 }) => {
     return (techName) => cdnIconByTech[normalize(techName)] ?? null
   }, [cdnIconByTech])
 
+  if (!normalized.length) return null
+
+  const doubled = [...normalized, ...normalized]
+
   return (
     <div className='overflow-hidden'>
       <div
-        className={`flex w-max items-center gap-6 py-2 about-marquee-track ${reverse ? 'about-marquee-reverse' : ''}`}
-        style={{ '--about-marquee-duration': `${duration}s` }}
+        className={`flex w-max items-center gap-6 py-2 tech-marquee-track ${reverse ? 'tech-marquee-reverse' : ''}`}
+        style={{ '--tech-marquee-duration': `${duration}s` }}
       >
         {doubled.map((tech, idx) => {
           const key = `${tech.name ?? tech.icon ?? 'tech'}-${idx}`
@@ -66,7 +67,7 @@ const MarqueeRow = ({ items, reverse = false, duration = 28 }) => {
               data-name={tech.name ?? ''}
               alt={tech.name ?? 'tech icon'}
               title={tech.name ?? ''}
-              className={`about-tech-icon h-10 w-10 opacity-100 transition-transform duration-200 hover:scale-110 ${contrastClass}`}
+              className={`tech-marquee-icon h-10 w-10 opacity-100 transition-transform duration-200 hover:scale-110 ${contrastClass}`}
               loading='lazy'
               decoding='async'
               onError={(e) => {
@@ -92,7 +93,7 @@ const MarqueeRow = ({ items, reverse = false, duration = 28 }) => {
   )
 }
 
-const AboutTechMarquee = ({ tech }) => {
+const TechMarquee = ({ tech }) => {
   const row1 = tech?.row1
   const row2 = tech?.row2
 
@@ -106,4 +107,4 @@ const AboutTechMarquee = ({ tech }) => {
   )
 }
 
-export default AboutTechMarquee
+export default TechMarquee

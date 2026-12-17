@@ -13,7 +13,7 @@ const AboutCertificatesShelf = () => {
           View all <ChevronRight className="h-3 w-3" />
         </Link>
       </div>
-      <div className="mt-4 grid grid-cols-3 gap-2">
+      <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
         {featured.map((c) => (
           <Link key={c.id} to={`/certificates/${c.id}`} className="group overflow-hidden rounded-xl bg-transparent hover:bg-muted/10 transition-colors">
             <img src={c.cover?.src} alt={c.cover?.alt || c.title} className="aspect-4/3 w-full object-cover" loading="lazy" />

@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react'
+import React from 'react'
 import QRCode from 'react-qr-code'
 import { Link, useParams } from 'react-router-dom'
 import { ExternalLink } from 'lucide-react'
@@ -15,10 +15,7 @@ const Share = () => {
   const linkedinUrl = profiles?.linkedin ?? ''
   const githubUrl = profiles?.github ?? ''
 
-  const portfolioUrl = useMemo(() => {
-    if (typeof window === 'undefined') return ''
-    return window.location.origin
-  }, [])
+  const portfolioUrl = 'https://sumitr995.vercel.app/'
 
   const items = [
     { id: 'linkedin', label: 'LinkedIn', value: linkedinUrl },

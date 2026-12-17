@@ -10,7 +10,7 @@ const AboutImpact = ({ stats }) => (
         const numeric = parseInt(String(s.value).replace(/\D/g, ''), 10) || 0
         const suffix = String(s.value).replace(/[0-9]/g, '')
         return (
-          <div key={s.label} className="rounded-xl bg-transparent p-4 border">
+          <div key={s.label} className="rounded-xl bg-transparent p-3 sm:p-4 border">
             <div className="text-xl font-semibold tracking-tight text-foreground flex items-baseline gap-0.5">
               <NumberTicker value={numeric} className="text-xl font-semibold tracking-tight text-foreground" />
               {suffix ? <span className="text-xl font-semibold tracking-tight text-foreground">{suffix}</span> : null}
