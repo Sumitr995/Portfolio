@@ -36,7 +36,7 @@ const projects = [
       "Prepared asset extraction support for images, diagrams, and charts using PyMuPDF.",
     ],
     "Github-Link": "https://github.com/Sumitr995/MarkForge",
-    "Live-Link": "https://markforge.sumitr995.me",
+    "Live-Link": "https://markforge-sumitr995.vercel.app/",
   },
   {
     id: "gdgc-designathon-2-0-platform",
@@ -99,7 +99,7 @@ const projects = [
       "Structured the backend using a modular architecture for scalability, maintainability, and production readiness.",
     ],
     "Github-Link": "https://github.com/Sumitr995/Auth-Service-App",
-    "Live-Link": "https://auth.sumitr995.me/",
+    "Live-Link": "https://auth-service-app.vercel.app/",
   },
   {
     id: "personal-engineering-portfolio",
@@ -129,7 +129,7 @@ const projects = [
       "Optimized performance for fast load times and efficient rendering across devices.",
     ],
     "Github-Link": "https://github.com/Sumitr995/Portfolio",
-    "Live-Link": "https://sumitr995.me/",
+    "Live-Link": "https://sumitr995.vercel.app/",
   },
   {
     id: "project-iris-auth-platform",

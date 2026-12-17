@@ -41,4 +41,4 @@
 - **LinkedIn:** [sumitr995](https://www.linkedin.com/in/sumitr995/)
 - **GitHub:** [Sumitr995](https://github.com/Sumitr995)
 - **Linktree:** [Sumit_995](https://linktr.ee/Sumit_995)
-- **Website:** [sumitr995.me](https://sumitr995.me/)
+- **Website:** [sumitr995.vercel.app](https://sumitr995.vercel.app/)
